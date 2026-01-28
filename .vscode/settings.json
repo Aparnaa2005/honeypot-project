@@ -1,0 +1,7 @@
+{
+  "rest-client.environmentVariables": {
+    "local": {
+      "API_KEY": "${env:API_KEY}"
+    }
+  }
+}
