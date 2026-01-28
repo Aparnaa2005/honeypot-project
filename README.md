@@ -14,6 +14,14 @@ Minimal FastAPI service for scam detection, agentic engagement, and intelligence
 uvicorn app.main:app --reload
 ```
 
+## Deploy (Render)
+
+1. Push the repo to GitHub (includes render.yaml).
+2. In Render, click New → Web Service → Use Blueprint.
+3. Select this repo and create the service.
+4. Set the `API_KEY` environment variable in Render.
+5. Deploy and test `/health` on the Render URL.
+
 ## Endpoints
 
 - `POST /honeypot` – primary API
